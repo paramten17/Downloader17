@@ -1,0 +1,55 @@
+.editing-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; padding: 10px; border: 1px solid var(--border); border-radius: 8px; background: white; }
+.editing-toolbar > button { min-height: 36px; border: 1px solid transparent; border-radius: 5px; padding: 7px 10px; font-size: 11px; font-weight: 550; background: transparent; }
+.editing-toolbar > button:hover:not(:disabled) { background: #f0f5f2; }
+.editing-toolbar > button[aria-pressed="true"] { color: var(--primary); background: var(--primary-light); border-color: #b8d2c5; }
+.editing-toolbar-divider { width: 1px; height: 24px; margin-inline: 4px; background: var(--border); }
+.editing-toolbar .options-toggle { margin-left: auto; color: var(--primary); }
+.editor-instructions { padding: 11px 3px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.editor-alert { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; background: #fff1ec; color: #8b3329; border: 1px solid #ecc2b8; border-radius: 7px; font-size: 12px; line-height: 1.7; margin-bottom: 12px; }
+.editor-warning { font-size: 11px; line-height: 1.7; color: #7a551d; padding: 9px 12px; margin-bottom: 10px; background: #fff6e3; border: 1px solid #f2deb0; border-radius: 6px; }
+.editable-page { position: relative; flex-shrink: 0; }
+.annotation-layer { position: absolute; inset: 0 auto auto 0; }
+.annotation-layer:focus-visible { outline-offset: 2px; }
+.annotation-layer:not(.tool-select):not(.tool-forms) { cursor: crosshair; }
+.annotation-layer.tool-draw { touch-action: none; }
+.annotation-item { position: absolute; outline: 1px solid transparent; }
+.annotation-item:hover { outline-color: #0d6e6380; }
+.annotation-item.is-selected { outline: 1.5px solid var(--primary); z-index: 2; }
+.annotation-content { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; margin: 0; border: 0; background: transparent; text-align: left; cursor: move; touch-action: none; overflow: hidden; user-select: none; }
+.annotation-content img, .annotation-content svg { display: block; width: 100%; height: 100%; pointer-events: none; }
+.annotation-content img { object-fit: fill; }
+.annotation-text { display: block; width: 100%; height: 100%; font-family: Arial, Helvetica, sans-serif; font-weight: 400; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.2; pointer-events: none; }
+.highlight-fill { display: block; width: 100%; height: 100%; opacity: .3; pointer-events: none; }
+.annotation-resize { position: absolute; bottom: -12px; right: -12px; width: 24px; height: 24px; border: 5px solid white; border-radius: 4px; background: var(--primary); cursor: nwse-resize; touch-action: none; }
+.drawing-preview { position: absolute; inset: 0; pointer-events: none; }
+.form-widget { position: absolute; background: white; outline: 1px solid #399b78; min-height: 10px; }
+.form-widget input:not([type="radio"]):not([type="checkbox"]), .form-widget textarea, .form-widget select { display: block; width: 100%; height: 100%; min-width: 0; padding: 1px 2px; border: 0; border-radius: 0; background: #f7fffa; color: #202c2a; font-size: inherit; font-family: Arial, Helvetica, sans-serif; resize: none; }
+.form-widget input[type="checkbox"], .form-widget input[type="radio"] { display: block; width: 100%; height: 100%; margin: 0; accent-color: var(--primary); }
+.form-widget-preview { pointer-events: none; outline: none; }
+.form-widget-preview input:disabled, .form-widget-preview textarea:disabled, .form-widget-preview select:disabled { color: #202c2a; -webkit-text-fill-color: #202c2a; opacity: 1; background: white; }
+.editor-panel { width: 230px; flex-shrink: 0; border-left: 1px solid var(--border); background: #fff; padding: 18px 16px; overflow-y: auto; }
+.editor-panel h2 { font-size: 13px; font-weight: 600; margin-bottom: 9px; }
+.editor-help { color: var(--muted); font-size: 10px; line-height: 1.8; }
+.editor-panel > label { display: block; font-size: 11px; font-weight: 550; margin-top: 18px; color: var(--text); overflow-wrap: anywhere; }
+.editor-panel > label > span { color: var(--muted); font-weight: 400; }
+.editor-panel input:not([type="checkbox"]):not([type="range"]):not([type="color"]), .editor-panel select, .editor-panel textarea { width: 100%; min-height: 35px; padding: 7px 8px; border: 1px solid #bacbc2; border-radius: 5px; background: white; color: var(--text); font-size: 12px; margin-top: 8px; }
+.editor-panel textarea { resize: vertical; min-height: 70px; }
+.editor-panel input[type="checkbox"] { display: block; width: 22px; height: 22px; accent-color: var(--primary); margin-top: 8px; }
+.editor-panel input[type="range"] { display: block; width: 100%; margin: 12px 0 0; accent-color: var(--primary); }
+.editor-panel input[type="color"] { display: block; height: 34px; width: 100%; margin-top: 8px; border: 1px solid #bacbc2; border-radius: 5px; background: white; cursor: pointer; }
+.editor-panel .form-panel-field small { display: block; color: var(--muted); font-size: 10px; line-height: 1.6; margin-top: 7px; }
+.editor-empty { margin-top: 15px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.editor-panel .font-note { border-top: 1px solid var(--border); margin-top: 24px; padding-top: 15px; }
+.remove-annotation { width: 100%; margin-top: 24px; color: #9a3a2f; border-color: #e1bcb5; background: #fff8f5; }
+.remove-annotation:hover { background: #fff0e9; }
+.signature-dialog { width: min(620px, calc(100vw - 32px)); }
+.signature-dialog .dialog-heading { margin-bottom: 10px; }
+.signature-dialog h2 { font-size: 23px; }
+.signature-pad { display: block; width: 100%; height: auto; aspect-ratio: 3; margin-top: 20px; background: #fbfdfb; border: 1px dashed #9dbbae; border-radius: 6px; touch-action: none; cursor: crosshair; }
+.signature-actions { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.signature-upload { display: block; margin-top: 22px; font-size: 13px; color: var(--muted); }
+.signature-upload input { display: block; max-width: 100%; font-size: 12px; margin-top: 10px; }
+.signature-dialog .editor-error { color: #9a3a2f; }
+.has-document .viewer-body { height: calc(100dvh - 420px); min-height: 440px; }
+@media (max-width: 1150px) { .has-document .viewer-body { flex-wrap: wrap; height: auto; } .has-document .thumbnails, .has-document .canvas-scroll { height: 470px; } .editor-panel { width: 100%; flex-basis: 100%; max-height: 340px; border-left: 0; border-top: 1px solid var(--border); } .editor-panel > label { max-width: 480px; } }
+@media (max-width: 640px) { .editing-toolbar { gap: 2px; padding: 6px; } .editing-toolbar > button { min-height: 38px; font-size: 11px; padding: 7px 8px; } .editing-toolbar-divider { display: none; } .editor-instructions { font-size: 11px; } .editor-panel { padding: 18px; } .editor-panel input:not([type="checkbox"]):not([type="range"]):not([type="color"]), .editor-panel select, .editor-panel textarea { font-size: 16px; } .has-document .thumbnails, .has-document .canvas-scroll { height: 400px; } .has-document .viewer-body { min-height: 400px; } .document-actions .button { flex: 1 1 auto; } .document-actions .button.primary { flex-basis: 100%; } .signature-dialog h2 { font-size: 20px; } }
