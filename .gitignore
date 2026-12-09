@@ -1,0 +1,37 @@
+# Installed dependencies
+node_modules/
+
+# Generated frontend output; keep frontend/vendor/pdfjs/build/ available
+/frontend/dist/
+/frontend/.vite/
+
+# Local documents, signatures, and verification output
+.local/
+uploads/
+exports/
+downloads/
+
+# Environment files and private key/certificate containers
+.env*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs, caches, and generated compiler metadata
+*.log
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Test output
+coverage/
+test-results/
+playwright-report/
+
+# macOS metadata
+.DS_Store
